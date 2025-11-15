@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Inicio - FanPage Lucas</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <!-- jQuery CDN (permitido, no es framework de estilos) -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="js/main.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="top-bar">
+            <div class="logo-area">
+                <span class="logo-text">Lucas Muras - Fan Page</span>
+            </div>
+
+            <!-- Controles de accesibilidad -->
+            <div class="accessibility-controls">
+                <button id="font-decrease" class="btn-secondary" type="button">A-</button>
+                <button id="font-increase" class="btn-secondary" type="button">A+</button>
+                <button id="theme-toggle" class="btn-secondary" type="button">Modo</button>
+            </div>
+        </div>
+
+        <nav class="main-nav">
+            <!-- Botón menú mobile -->
+            <button class="nav-toggle" id="nav-toggle" type="button">☰</button>
+
+            <ul class="nav-list" id="nav-list">
+                <li><a href="index.html" class="nav-link active">Inicio</a></li>
+                <li><a href="curriculum.html" class="nav-link">Temporadas</a></li>
+                <li><a href="proyectos.html" class="nav-link">Personajes</a></li>
+                <li><a href="contacto.html" class="nav-link">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="main-content">
+        <!-- Hero -->
+        <section class="hero">
+            <div class="hero-text">
+                  <h1>Strangers Thinks</h1>
+                  <p>Strangers Thinks es una serie ambientada en una pequeña ciudad de los años 80 donde sucesos sobrenaturales y misterios del pasado convergen.
+                  La historia mezcla aventura, amistad y elementos de ciencia ficción para crear una atmósfera de suspense y nostalgia.</p>
+                  <p>En esta Fan Page encontrarás información sobre las temporadas, los personajes y detalles relevantes del universo de la serie.</p>
+                  <a href="proyectos.html" class="btn-primary">Ver personajes</a>
+            </div>
+
+            <div class="hero-image-wrapper">
+                <img src="imagenes/inicio.jpg" alt="Imagen principal" class="hero-image">
+            </div>
+        </section>
+
+        <!-- Conocimientos rápidos -->
+        <section class="section">
+            <h2>Conocimientos</h2>
+            <div class="skills-grid">
+                    <article class="skill-card">
+                        <h3>Ambientación</h3>
+                        <p>Década de 1980: estética, tecnología y referencias culturales que marcan el tono de la serie.</p>
+                    </article>
+                    <article class="skill-card">
+                        <h3>Misterio y Sobrenatural</h3>
+                        <p>Fenómenos inexplicables y amenazas de otra dimensión que impulsan la trama.</p>
+                    </article>
+                    <article class="skill-card">
+                        <h3>Personajes</h3>
+                        <p>Relaciones de amistad, familias rotas y el desarrollo de héroes inesperados.</p>
+                    </article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-contact">
+            <a href="contacto.html" class="btn-primary contact-now">Contactame Ahora</a>
+        </div>
+    </footer>
+</body>
+</html>
